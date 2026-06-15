@@ -1,19 +1,19 @@
-# machine-learning-2
-machine learning project 
-Project: Customer Segmentation
-Dataset Used:
+# customer segmentation using k-means
+#machine learning project 
+##Project: Customer Segmentation
+##Dataset Used:
 Mall Customers Dataset / Customer Dataset
 Goal:
 Group customers into clusters based on behavior.
-Libraries Used:
+##Libraries Used:
 pandas
 numpy
 matplotlib
 seaborn
 sklearn
-Machine Learning Algorithm:
+##Machine Learning Algorithm:
 KMeans Clustering
-Steps Performed:
+##Steps Performed:
 Load dataset
 Select important features
 Apply KMeans clustering
